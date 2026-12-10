@@ -33,7 +33,7 @@
 - Best Project Award — ICCRIP 2026, NICMAR
 - Winner — Machine Learning Hackathon
 - West Zone Finalist — PJMT / National Green Earth Challenge
-- 1st Position — CIRA Ideathon
+- 1st Position — CEERAS Ideathon
 - Top 10 — Shaastra 2026
 
 ## Let's Connect
