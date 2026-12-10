@@ -1,6 +1,6 @@
 <div align="center">
 
-![Mechanical gears banner](assets/gears.svg)
+![Animated 3D mechanical banner](assets/banner.gif)
 
 # Hi, I'm Prachi Dashrath 🔧
 
@@ -44,8 +44,6 @@ CAD Design Intern at **SKF** (Jun–Jul 2026) — designed 9 mechanical componen
 ---
 
 <div align="center">
-
-![Mechanical gears banner](assets/gears.svg)
 
 **Design. Analyse. Build. Repeat.**
 
