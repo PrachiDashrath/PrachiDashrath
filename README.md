@@ -1,6 +1,6 @@
 <div align="center">
 
-![Animated 3D mechanical banner](assets/banner.gif)
+![Mechanical gears banner](assets/gears.svg)
 
 # Hi, I'm Prachi Dashrath 🔧
 
