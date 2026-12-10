@@ -38,7 +38,7 @@
 
 ## Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/prachi-dashrath) · [Portfolio](https://ixsite.com/mech-it) · [Medium](https://prachidashrath.medium.com)
+[LinkedIn](https://www.linkedin.com/in/prachi-dashrath) · [Portfolio](https://prachidashrath1.wixsite.com/mechit) · [Medium](https://prachidashrath.medium.com)
 
 ---
 
