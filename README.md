@@ -11,7 +11,7 @@ CAD Design Intern at **SKF** (Jun–Jul 2026) — designed 9 mechanical componen
 
 ## About Me
 
-- 🎓 B.Tech in Mechanical Engineering (2025–2028), CGPA 7.9 — with a Diploma in Computer Engineering
+- 🎓 B.Tech in Mechanical Engineering (2025–2028) — with a Diploma in Computer Engineering
 - ⚙️ I design in **Creo Parametric** and **SolidWorks**, and validate with **ANSYS** and **SimScale**
 - 🤖 I also apply AI/ML and Python to engineering problems — design automation, diagnostics and tooling
 - ✍️ Technical blogger and open-source learner
