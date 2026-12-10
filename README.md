@@ -5,7 +5,6 @@
 # Hi, I'm Prachi Dashrath 🔧
 
 **Mechanical Engineering undergraduate at Cummins College, Pune**
-CAD Design Intern at **SKF** (Jun–Jul 2026) — designed 9 mechanical components and fixtures
 
 </div>
 
